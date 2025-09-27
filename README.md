@@ -1,2 +1,35 @@
-# Estrutuda_De_Dados_Work_Filas_Pilhas_CC4P28
-Trabalho sobre pilhas e filhas (encadeadas e sequencias) de estrutura de dados
+# 📚 Estrutura de Dados – Trabalho CC4P28 - PILHAS E FILAS
+
+Trabalho da disciplina de **Estrutura de Dados**, desenvolvido para entendimento e aplicação de métodos comuns para filas e pilhas, para entrega em sala de aula. 
+
+---
+
+## 🚀 Compilação e Execução
+
+### 🔹 Pilha Estática Sequencial
+```bash
+gcc -Wall -Wextra -O2 -Iinclude teste_pilha.c pilha.c -o teste_pilha.exe
+.\teste_pilha.exe
+```
+
+### 🔹 Fila Estática Sequencial
+```bash
+gcc -Wall -Wextra -O2 -Iinclude teste_fila.c fila.c -o teste_fila.exe
+.\teste_fila.exe
+```
+
+### 🔹 Pilha Estática Encadeada
+```bash
+gcc -Wall -Wextra -O2 -Iinclude teste_pilha_enc.c pilha_enc.c -o teste_pilha_enc.exe
+.\teste_pilha_enc.exe
+```
+
+### 🔹 Programa Integrado (Menu de PILHAS E FILAS)
+```bash
+gcc -Wall -Wextra -O2 -Iinclude menu_pilhas_filas.c fila.c fila_enc.c pilha.c pilha_enc.c -o menu_pilhas_filas.exe
+.\menu_pilhas_filas.exe
+```
+
+👥 Integrantes
+🔹Diogo Canevarollo – G88EGH6
+🔹Igor Beltramello – G058AI0
