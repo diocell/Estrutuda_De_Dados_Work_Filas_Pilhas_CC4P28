@@ -30,6 +30,12 @@ gcc -Wall -Wextra -O2 -Iinclude menu_pilhas_filas.c fila.c fila_enc.c pilha.c pi
 .\menu_pilhas_filas.exe
 ```
 
+### 🔹 Verificador de Parenteses
+```bash
+gcc -Wall -Wextra -O2 -Iinclude verificador_parenteses.c pilha.c -o verificador_parenteses.exe
+.\verificador_parenteses.exe
+```
+
 👥 Integrantes
 🔹Diogo Canevarollo – G88EGH6
 🔹Igor Beltramello – G058AI0
